@@ -1,0 +1,9 @@
+DIGUITE SU EDAD"
+	Leer EDAD1
+	SI EDAD1 >= 18 Entonces
+			Escribir NOMBRE, " ES MAYOR DE EDAD"
+		SiNo
+			Escribir NOMBRE, " ES MENOR DE EDAD"
+		FinSi
+
+FinAlgoritmo
